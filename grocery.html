@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Groceries</title>
+</head>
+<body>
+    <style>
+        @media (min-width:0px){
+        header{
+            display: flex;
+            border: 1px solid black;
+            border-style: dashed;
+            color: black;
+            background-color: rgb(139, 183, 179);
+        }
+        .logo{
+            margin: 20px;
+            border: 1px solid black;
+            border-style: dashed;
+            border-radius: 150px;
+        }
+        .name{
+            font-size: bolder;
+            margin: 20px;
+            margin-top: 30px;
+            font-size: x-large;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        ol{
+           margin-left: auto;
+           display: inline-flex;
+           gap: 20px;
+           list-style: none;
+           align-items: center;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        li{
+            margin-right: 10px;
+            cursor: pointer;
+            border: 1px solid black;
+            padding: 5px;
+            border-radius: 20px;
+        }
+        li:hover{
+            background-color: whitesmoke;
+            color: solid black;
+        }
+    
+        li:hover{
+            background-color: blue;
+            color: white;
+        }
+        .scroll{
+            margin-top: 5px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            background-color: rgb(159, 191, 188);
+            border: 1px solid black;
+            border-style: dashed;
+            padding: 5px;
+
+        }
+        .product{
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap: 10px;
+            margin-top: 20px;
+           
+        }
+        .img{
+            text-align: center;
+            border: 1px solid black;
+            border-style: dashed;
+            padding: 10px;
+        }
+        footer{
+            text-align: right;
+            background-color: rgb(139, 183, 179);
+            border: 1px solid black;
+            border-style: dashed;
+            margin-top: 10px;
+            padding-right: 10px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        .veg{
+            transition: 1.5s;
+        }
+
+        .veg:hover{
+             transform: scale(0.5);
+        }
+        .animation{
+            text-align: center;
+            /* border: 1px solid black; */
+            padding: 10px;
+            display:inline-block;
+            font-weight: bolder;
+            margin-left: 1400px;
+            border-radius: 200px;
+            background-color: rgb(185, 221, 218);
+            animation: blinkAnimation 1.5s infinite;
+        }
+        @Keyframes blinkAnimation{
+            23%  {color: rgb(99, 5, 94);}
+            60%  { color:  rgb(85, 0, 255);}
+            100% { color:  rgb(237, 11, 11);}
+        }
+        .text{
+            text-align: center;
+            transition: 1.5px;
+        }
+        .text:hover{
+            transform: scale(1.5);
+        }
+    }
+        </style>
+    <header>
+            <img  class="logo" src="logo-g.png" width="50px" height="50px">
+            <h3 class="name" >Grocery store</h3>
+        <ol>
+            <li>Home</li>
+            <li>Products</li>
+            <li>About Us</li>
+            <li>Contact</li>
+        </ol>
+    </header>
+    <marquee class="scroll" direction="right"><i>20% off for all Products</i></marquee>
+    <div class="animation">
+        <h3 class="ani">Exclusive<br> offer!!</h3>
+    </div>
+    <div class="product">
+        <div class="img"><img src="vegetable img/veg.png" width="200px" height="200px" class="veg">
+            <h3 class="text">Vegetables</h3>
+        <a href="vegetable.html">Go page</a>
+        </div>
+        <div class="img"><img src="fruit img/fru.png" width="200px" height="200px" class="veg">
+            <h3 class="text">Fruits</h3>
+            <a href="fruits.html">Go page</a>
+        </div>
+        <div class="img"><img src="snacks/sna.png" width="200px" height="200px" class="veg">
+            <h3 class="text">Snacks</h3>
+            <a href="snacks.html">Go page</a>
+        </div>
+        <div class="img"><img src="juice/juice.png" width="200px" height="200px" class="veg">
+            <h3 class="text">Juices</h3>
+            <a href="juice.html">Go page</a>
+        </div>
+    </div>
+    <footer>
+        <h3>Thank you!! Visit again..</h3>
+        
+    </footer>
+</body>
+</html>

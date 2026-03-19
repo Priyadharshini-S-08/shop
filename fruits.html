@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Fruits</title>
+
+<style>
+
+.top{
+display:flex;
+justify-content:space-between;
+margin:10px;
+}
+
+.fruit{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+margin:20px;
+}
+
+.fruit1{
+text-align:center;
+border:2px dotted black;
+padding:10px;
+background:#c8e6c9;
+}
+
+h3{
+text-align:center;
+background:#99d69b;
+padding:10px;
+}
+
+.btn{
+cursor:pointer;
+padding:5px 10px;
+}
+
+.btn:hover{
+background-color:rgb(26,26,175);
+color:white;
+}
+
+
+</style>
+</head>
+
+<body>
+
+<div class="top">
+<a href="grocery.html"><button>🏠 Home</button></a>
+<a href="cart.html"><button>🛒 Cart</button></a>
+</div>
+
+<h3>FRUITS</h3>
+
+<div class="fruit">
+
+<div class="fruit1">
+<img src="fruit img/fruit1.png" width="200" height="200">
+<h4>Apple</h4>
+<h4>Price: ₹100</h4>
+<button onclick="addToCart('Apple',100)" class="btn">Add to Cart</button>
+</div>
+
+<div class="fruit1">
+<img src="fruit img/fruit2.png" width="200" height="200">
+<h4>Orange</h4>
+<h4>Price: ₹70</h4>
+<button onclick="addToCart('Orange',70)" class="btn">Add to Cart</button>
+</div>
+
+<div class="fruit1">
+<img src="fruit img/fruit3.png" width="200" height="200">
+<h4>Mango</h4>
+<h4>Price: ₹25</h4>
+<button onclick="addToCart('Mango',25)" class="btn">Add to Cart</button>
+</div>
+
+<div class="fruit1">
+<img src="fruit img/fruit4.png" width="200" height="200">
+<h4>Grapes</h4>
+<h4>Price: ₹40</h4>
+<button onclick="addToCart('Grapes',40)" class="btn">Add to Cart</button>
+</div>
+
+</div>
+
+
+<script>
+
+function addToCart(name,price){
+
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+cart.push({
+name:name,
+price:price
+});
+
+localStorage.setItem("cart",JSON.stringify(cart));
+
+alert(name + " added to cart!");
+
+}
+
+</script>
+
+</body>
+</html>
